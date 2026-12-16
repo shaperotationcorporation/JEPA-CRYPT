@@ -1,0 +1,6 @@
+model,execution_mode,server_params_m,bootstraps,pusht_success_rate_pct,pusht_episodes_solved,pusht_episodes_total,one_step_mse,roll5_nmse_ctx3,roll5_nmse_ctx1,eval_time_sec,fhe_min_cosine,fhe_max_abs_err,blind_voe_ratio,blind_mpc16_agreement_pct,blind_mpc16_spearman
+PLDM (published),Plaintext,,,78.0,,,,,,,,,,,
+DINO-WM (published),Plaintext,,,92.0,,,,,,,,,,,
+LeWorldModel (published / repro),Plaintext,11.74,,96.0,48,50,0.0074,0.0351,0.0369,44.8,,,,,
+Encrypted WM - Standard,128-bit FHE,6.96,0,98.0,49,50,0.0094,0.0401,0.0508,24.1,1.000000000000,2.71e-08,209.95,100.0,1.0000
+Encrypted WM - Compact,128-bit FHE,4.66,0,100.0,50,50,0.0114,0.0459,0.0533,19.9,1.000000000000,3.84e-08,166.38,100.0,1.0000
